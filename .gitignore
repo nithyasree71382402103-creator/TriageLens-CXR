@@ -1,0 +1,42 @@
+# Frontend dependencies
+node_modules/
+dist/
+.vite/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Authentication and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+client_secret*.json
+*serviceAccount*.json
+
+# Database and private data
+*.db
+*.db-*
+*.sqlite*
+backend/database/
+backend/uploads/
+backend/reports/
+
+# Medical datasets
+datasets/
+*.dcm
+*.dicom
+
+# Temporary and backup files
+*.bak
+*.zip
+*.log
+*.tmp
+
+# Editor settings
+.vscode/
+frontend/test-report.pdf
